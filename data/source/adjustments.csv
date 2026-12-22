@@ -1,0 +1,3 @@
+adjustment_id,product_id,location_id,quantity,unit,effective_at,posted_at,reason_code,reason_note,reference_id
+ADJ-001,SKU-001,STORE-NORTH,-2,each,2026-02-14T12:00:00.000Z,2026-02-14T13:00:00.000Z,cycle_count,Signed cycle-count correction,ADJREF-001
+ADJ-002,SKU-005,STORE-SOUTH,-5,kilogram,,2026-04-04T09:00:00.000Z,unclear,Timing and cause not documented,ADJREF-002

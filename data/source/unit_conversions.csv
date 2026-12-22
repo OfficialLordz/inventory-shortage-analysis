@@ -1,0 +1,17 @@
+product_id,unit,base_unit,to_base_factor
+SKU-001,each,each,1
+SKU-001,box,each,12
+SKU-002,each,each,1
+SKU-002,carton,each,24
+SKU-003,litre,litre,1
+SKU-003,millilitre,litre,0.001
+SKU-004,metre,metre,1
+SKU-004,coil,metre,25
+SKU-005,kilogram,kilogram,1
+SKU-005,gram,kilogram,0.001
+SKU-006,pair,pair,1
+SKU-006,case,pair,20
+SKU-007,each,each,1
+SKU-007,dozen,each,12
+SKU-008,litre,litre,1
+SKU-008,bottle,litre,0.75
